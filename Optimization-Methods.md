@@ -34,6 +34,12 @@ The inputs are the parental pairs and the contribution of the first parents. To 
 
 ## Mutation
 
+To provide additional stochasticity to the children, random mutations were added to the children's chromosomes. The mutations were sampled from a zero mean normal distribution with a continuously decreasing variance. As the population focuses on the final answer, the mutation variance approaches zero to remove the increased searching from the stochaticity.
+
+```Julia
+
+```
+
 # ADAM
 
 # Hooke Jeeves
